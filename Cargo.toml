@@ -1,0 +1,17 @@
+[package]
+name = "schain"
+version = "0.1.0"
+edition = "2021"
+authors = ["tf-klizma"]
+license = "MIT"
+description = "Resolve symlink chains and report cycles from the command line."
+
+[dependencies]
+
+[lib]
+name = "schain"
+path = "src/lib.rs"
+
+[[bin]]
+name = "schain"
+path = "src/main.rs"
